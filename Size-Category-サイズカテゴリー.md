@@ -1,7 +1,7 @@
 ## Size Category(EN)
 My categorize to define difficulty of training
 - Tiny - very difficult (only adaption training work)
-- small - hard (need some phonome-audio from other dataset)
+- small - hard (need some phonome-audio from other dataset or tts)
 - medium - easy
 - large - hard (take time)
 - Huge - difficult(too take time)
