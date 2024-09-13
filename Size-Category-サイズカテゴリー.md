@@ -14,6 +14,20 @@ My categorize to define difficulty of training
 
 
 ## クラス分け(datasetの分類)
+### 推奨Checkpointサイズ
+lightningの設定で **configs/callbacks/model_checkpoint.yaml**の中の**every_n_epochs**で決めます。(デフォルトは100)
+
+それと、**save_top_k**の設定を見直しましょう。これより増えた時に、古いcheckpointが消えます。
+
+ただ、この安全装置を外すとディスク容量が溢れます。(tinyとかsmallを放置してたら10000エポックを超えて、25GB超えて悲劇がおきます。)
+
+逆に、ファイル数多いと、checkpointが作成されません。
+
+- tiny -500
+- small -250
+- medium -100
+- large -50
+- huge -25
 ### TODO トレーニング方法
 ### トレーニング時間
 A4000とかの高速な訓練環境を前提
