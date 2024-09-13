@@ -27,7 +27,14 @@ lightningの設定で **configs/callbacks/model_checkpoint.yaml**の中の**ever
 - small -250
 - medium -100
 - large -50
-- huge -25
+- huge -25 - 10
+
+#### checkpoint数の求め方 - １時間に何個作るか
+1 epochに、かかる時間を表示で見てみる。60分を、それでわれば、１時間あたりで進むエポック数が予想できます。(ただし、学習が途中から早くなることもある)
+
+ファイル数が多い場合(１万から２万ほどの場合) - 1epochに2-3分かかります。この場合は、保存を per 10(fine-tune) か per 25(from-scratch)ぐらいに設定しています。
+
+
 ### TODO トレーニング方法
 ### トレーニング時間
 A4000とかの高速な訓練環境を前提
