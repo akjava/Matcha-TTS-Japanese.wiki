@@ -48,3 +48,4 @@ kacltokicltokucltokecltokoclto.
 - cl の表記はこれでいいのか？
 - N も同様
 - aa,ii と切ったけど、続けた方がいいのか？
+- ファイルの出力名をどうにかしたい
